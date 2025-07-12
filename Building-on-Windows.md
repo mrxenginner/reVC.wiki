@@ -1,7 +1,7 @@
 
 ### Quick Guide
 
-The easiest way to compile and run `re3` is to first [install](https://visualstudio.microsoft.com/downloads/) Visual Studio 2015 or later in your machine. You need to make sure you also download the "Desktop development with C++" additional package as shown in the image below.
+The easiest way to compile and run `reVC` is to first [install](https://visualstudio.microsoft.com/downloads/) Visual Studio 2015 or later in your machine. You need to make sure you also download the "Desktop development with C++" additional package as shown in the image below.
 
 ![](https://camo.githubusercontent.com/308942d639c760b45c5c8f4029473c66c7aadfc13735eb051a4aeb563975e4d6/68747470733a2f2f692e696d6775722e636f6d2f47466f795543652e706e67)  
 Visual Studio Installer: C++ Tools
@@ -10,15 +10,15 @@ You'll need `git` installed in your computer to pull the code. You can get it [h
 
 ![](https://github.com/user-attachments/assets/732559af-6206-4612-8aa8-25311a9aeebc)
 
-You should also use `setx` to define the directory where GTA is installed in your computer. Usually it's in `C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto 3`. This is necessary to copy the `re3` executable into GTA 3 directory after each build.
+You should also use `setx` to define the directory where GTA is installed in your computer. Usually it's in `C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto Vice City`. This is necessary to copy the `reVC` executable into GTA Vice City directory after each build.
 
 ![](https://camo.githubusercontent.com/2e019ff15bbdf93b7c95e8c94ba7c381ada4f002b9a2ee4ba8ee1efe6eb9405b/68747470733a2f2f692e696d6775722e636f6d2f50313268356b612e706e67)  
 
-If the clone succeed then a folder called `re3` will be created. You can just `cd re3` or open with the File Explorer. You can click one of `premake-vs<X>.cmd` files to generate the VS solution files. In my case, as VS 2019 is installed, then it would be `premake-vs2019.cmd`.
+If the clone succeed then a folder called `reVC` will be created. You can just `cd reVC` or open with the File Explorer. You can click one of `premake-vs<X>.cmd` files to generate the VS solution files. In my case, as VS 2019 is installed, then it would be `premake-vs2019.cmd`.
 
 ![](https://camo.githubusercontent.com/440721aa86471ac23564f346e3c58b84e137ac5b16cb27b860bf6349e2c175f0/68747470733a2f2f692e696d6775722e636f6d2f7a767a437352562e706e67)  
 
-A `build` folder will be created. Open it and click at `re3.sln` file to open the project.
+A `build` folder will be created. Open it and click at `reVC.sln` file to open the project.
 
 ![](https://camo.githubusercontent.com/d606efe30459904a91df6c46ada4b84f6e59401b4ba6336029fb7c28d525fb76/68747470733a2f2f692e696d6775722e636f6d2f48356874656a752e706e67)  
 
@@ -30,7 +30,7 @@ Now you must copy some extra `DLL` files to your GTA installation directory. Cop
 
 ![](https://camo.githubusercontent.com/dd819c4ab07b24c44ff19a1991d646f91326a9014538bfd06643bad72e014d84/68747470733a2f2f692e696d6775722e636f6d2f68796c385554642e706e67)  
 
-If you compile the "Debug" variant the executable will be only named `re3.exe`. The "Release" one will be `re3-release.exe`. Note that both `libmpg123-0.dll` and `OpenAL32.dll` are copied into the game folder.
+If you compile the "Debug" variant the executable will be only named `reVC.exe`. The "Release" one will be `reVC-release.exe`. Note that both `libmpg123-0.dll` and `OpenAL32.dll` are copied into the game folder.
 
 ### Premake Options
 
